@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iridium QA Report &mdash; April 01, 2026 at 02:21</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:#f3f4f6; color:#1f2937; }
+  .container { max-width:960px; margin:0 auto; padding:24px 16px; }
+  h1 { font-size:22px; }
+  h2 { font-size:17px; margin-bottom:12px; color:#374151; }
+  .header { background:linear-gradient(135deg,#1e293b,#0f172a); color:white; padding:32px 0; }
+  .header .container { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+  .card { background:white; border-radius:12px; box-shadow:0 1px 3px rgba(0,0,0,.08); padding:24px; margin-bottom:20px; }
+  .metric { text-align:center; }
+  .metric .number { font-size:36px; font-weight:700; }
+  .metric .label { font-size:13px; color:#6b7280; margin-top:2px; }
+  table { width:100%; border-collapse:collapse; }
+  th { text-align:left; padding:10px 14px; background:#f9fafb; color:#6b7280; font-size:12px; text-transform:uppercase; letter-spacing:.5px; }
+  .footer { text-align:center; color:#9ca3af; font-size:12px; padding:24px 0; }
+  @media print { body { background:white; } .card { box-shadow:none; border:1px solid #e5e7eb; } }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- HEADER                                          -->
+<!-- ═══════════════════════════════════════════════ -->
+<div class="header">
+<div class="container">
+    <div>
+        <h1>&#11042; Iridium QA Report</h1>
+        <div style="color:#94a3b8;margin-top:4px">April 01, 2026 at 02:21</div>
+    </div>
+    <div style="display:flex;align-items:center;gap:10px;font-size:28px;font-weight:700;color:#f59e0b">
+        <span>&#9888;</span> Needs Attention
+    </div>
+</div>
+</div>
+
+<div class="container">
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- SECTION 1: EXECUTIVE SUMMARY (for everyone)     -->
+<!-- ═══════════════════════════════════════════════ -->
+<div class="card">
+    <h2>Executive Summary</h2>
+    <p style="color:#4b5563;margin-bottom:16px">2 test(s) failed. Some areas of the application may have issues.</p>
+
+    <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:20px">
+        <div class="metric" style="flex:1;min-width:100px;background:#f0fdf4;border-radius:8px;padding:16px">
+            <div class="number" style="color:#16a34a">10</div>
+            <div class="label">Passed</div>
+        </div>
+        <div class="metric" style="flex:1;min-width:100px;background:#fef2f2;border-radius:8px;padding:16px">
+            <div class="number" style="color:#dc2626">2</div>
+            <div class="label">Failed</div>
+        </div>
+        <div class="metric" style="flex:1;min-width:100px;background:#fffbeb;border-radius:8px;padding:16px">
+            <div class="number" style="color:#d97706">13</div>
+            <div class="label">Skipped</div>
+        </div>
+        <div class="metric" style="flex:1;min-width:100px;background:#f0f9ff;border-radius:8px;padding:16px">
+            <div class="number" style="color:#2563eb">40%</div>
+            <div class="label">Pass Rate</div>
+        </div>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;background:#f9fafb;border-radius:8px;padding:12px 18px;flex-wrap:wrap;gap:8px">
+        <span style="color:#6b7280">Risk Level: <strong style="color:#f59e0b">Medium Risk</strong></span>
+        <span style="color:#6b7280">Total Time: <strong>7.5s</strong></span>
+        <span style="color:#6b7280">Tests Run: <strong>25</strong></span>
+    </div>
+</div>
+
+<!-- ─── Area breakdown ─── -->
+<div class="card">
+    <h2>Areas Tested</h2>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+        
+        <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:14px 18px;min-width:140px">
+            <div style="display:flex;align-items:center;gap:8px">
+                <span style="color:#ef4444;font-size:20px">&#9679;</span>
+                <span style="font-weight:600;color:#1f2937">AIFeatures</span>
+            </div>
+            <div style="color:#6b7280;font-size:13px;margin-top:4px">Issues Found &middot; 2/4</div>
+        </div>
+        <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:14px 18px;min-width:140px">
+            <div style="display:flex;align-items:center;gap:8px">
+                <span style="color:#22c55e;font-size:20px">&#9679;</span>
+                <span style="font-weight:600;color:#1f2937">AuthAPI</span>
+            </div>
+            <div style="color:#6b7280;font-size:13px;margin-top:4px">Passed &middot; 2/4</div>
+        </div>
+        <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:14px 18px;min-width:140px">
+            <div style="display:flex;align-items:center;gap:8px">
+                <span style="color:#f59e0b;font-size:20px">&#9679;</span>
+                <span style="font-weight:600;color:#1f2937">UsersAPI</span>
+            </div>
+            <div style="color:#6b7280;font-size:13px;margin-top:4px">Skipped &middot; 0/4</div>
+        </div>
+        <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:14px 18px;min-width:140px">
+            <div style="display:flex;align-items:center;gap:8px">
+                <span style="color:#22c55e;font-size:20px">&#9679;</span>
+                <span style="font-weight:600;color:#1f2937">DBValidation</span>
+            </div>
+            <div style="color:#6b7280;font-size:13px;margin-top:4px">Passed &middot; 4/4</div>
+        </div>
+        <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:14px 18px;min-width:140px">
+            <div style="display:flex;align-items:center;gap:8px">
+                <span style="color:#f59e0b;font-size:20px">&#9679;</span>
+                <span style="font-weight:600;color:#1f2937">PostLogin</span>
+            </div>
+            <div style="color:#6b7280;font-size:13px;margin-top:4px">Skipped &middot; 0/4</div>
+        </div>
+        <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;padding:14px 18px;min-width:140px">
+            <div style="display:flex;align-items:center;gap:8px">
+                <span style="color:#22c55e;font-size:20px">&#9679;</span>
+                <span style="font-weight:600;color:#1f2937">LoginUI</span>
+            </div>
+            <div style="color:#6b7280;font-size:13px;margin-top:4px">Passed &middot; 2/5</div>
+        </div>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════ -->
+<!-- SECTION 2: TECHNICAL DETAILS (for engineers)    -->
+<!-- ═══════════════════════════════════════════════ -->
+<div class="card">
+    <h2>Technical Details</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Test</th>
+                <th style="text-align:center">Status</th>
+                <th style="text-align:right">Duration</th>
+            </tr>
+        </thead>
+        <tbody>
+            
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_test_generator_returns_cases</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ai.test_ai_features.TestAIFeatures</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">AssertionError: Expected at least one test case
+assert 0 &gt; 0
+ +  where 0 = len([])</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fee2e2;color:#991b1b;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">FAILED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">1.47s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_bug_classifier_returns_dict</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ai.test_ai_features.TestAIFeatures</div>
+                
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#dcfce7;color:#166534;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">PASSED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.74s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_self_healer_returns_selector</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ai.test_ai_features.TestAIFeatures</div>
+                
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#dcfce7;color:#166534;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">PASSED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">2.58s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_pytest_code_generation</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ai.test_ai_features.TestAIFeatures</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">AssertionError: Generated code should contain pytest content
+assert ('import pytest' in '# AI generation failed for: User registration with email verification\n' or 'def test_' in '# AI generation failed for: User registration with email verification\n')</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fee2e2;color:#991b1b;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">FAILED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.74s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_api_health</div>
+                <div style="font-size:12px;color:#9ca3af">tests.api.test_auth_api.TestAuthAPI</div>
+                
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#dcfce7;color:#166534;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">PASSED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.01s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_login_endpoint_exists</div>
+                <div style="font-size:12px;color:#9ca3af">tests.api.test_auth_api.TestAuthAPI</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">No login endpoint found</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.01s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_unauthenticated_protected_route</div>
+                <div style="font-size:12px;color:#9ca3af">tests.api.test_auth_api.TestAuthAPI</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">No protected route found to test</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.00s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_response_time_acceptable</div>
+                <div style="font-size:12px;color:#9ca3af">tests.api.test_auth_api.TestAuthAPI</div>
+                
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#dcfce7;color:#166534;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">PASSED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.01s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_users_list_endpoint</div>
+                <div style="font-size:12px;color:#9ca3af">tests.api.test_users_api.TestUsersAPI</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">No users endpoint found</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.00s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_single_resource_endpoint</div>
+                <div style="font-size:12px;color:#9ca3af">tests.api.test_users_api.TestUsersAPI</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">No single-resource endpoint found</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.00s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_invalid_resource_returns_404</div>
+                <div style="font-size:12px;color:#9ca3af">tests.api.test_users_api.TestUsersAPI</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">No resource endpoint found for 404 test</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.00s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_products_or_orders_endpoint</div>
+                <div style="font-size:12px;color:#9ca3af">tests.api.test_users_api.TestUsersAPI</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">No product/order endpoints found</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.00s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_session_insert_and_retrieve</div>
+                <div style="font-size:12px;color:#9ca3af">tests.database.test_db_validation.TestDBValidation</div>
+                
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#dcfce7;color:#166534;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">PASSED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.01s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_order_insert_and_retrieve</div>
+                <div style="font-size:12px;color:#9ca3af">tests.database.test_db_validation.TestDBValidation</div>
+                
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#dcfce7;color:#166534;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">PASSED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.00s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_api_log_and_stats</div>
+                <div style="font-size:12px;color:#9ca3af">tests.database.test_db_validation.TestDBValidation</div>
+                
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#dcfce7;color:#166534;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">PASSED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.01s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_duplicate_session_handling</div>
+                <div style="font-size:12px;color:#9ca3af">tests.database.test_db_validation.TestDBValidation</div>
+                
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#dcfce7;color:#166534;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">PASSED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.01s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_redirects_away_from_login</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ui.test_inventory.TestPostLogin</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">Login credentials not configured or login failed — skipping</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.68s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_page_has_navigation</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ui.test_inventory.TestPostLogin</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">Login credentials not configured or login failed — skipping</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.17s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_page_title_set</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ui.test_inventory.TestPostLogin</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">Login credentials not configured or login failed — skipping</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.16s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_no_error_after_login</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ui.test_inventory.TestPostLogin</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">Login credentials not configured or login failed — skipping</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.17s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_login_page_loads</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ui.test_login.TestLoginUI</div>
+                
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#dcfce7;color:#166534;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">PASSED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.25s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_login_form_visible</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ui.test_login.TestLoginUI</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">Login selectors not configured — run Auto Detect first</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.05s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_login_with_valid_credentials</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ui.test_login.TestLoginUI</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">Login selectors not configured — run Auto Detect first</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.05s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_login_with_invalid_credentials</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ui.test_login.TestLoginUI</div>
+                <div style="background:#f9fafb;border:1px solid #e5e7eb;border-radius:6px;padding:10px;margin-top:6px;font-family:monospace;font-size:12px;white-space:pre-wrap;color:#6b7280;max-height:160px;overflow:auto">Login selectors not configured — run Auto Detect first</div>
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">SKIPPED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.04s</td>
+        </tr>
+        <tr style="border-bottom:1px solid #f3f4f6">
+            <td style="padding:12px 14px">
+                <div style="font-weight:500;color:#1f2937">test_page_title_not_empty</div>
+                <div style="font-size:12px;color:#9ca3af">tests.ui.test_login.TestLoginUI</div>
+                
+            </td>
+            <td style="padding:12px 14px;text-align:center"><span style="background:#dcfce7;color:#166534;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600">PASSED</span></td>
+            <td style="padding:12px 14px;text-align:right;color:#6b7280;font-family:monospace">0.39s</td>
+        </tr>
+        </tbody>
+    </table>
+</div>
+
+</div><!-- /container -->
+
+<div class="footer">
+    Generated by Iridium QA &middot; AI-Powered Test Automation
+</div>
+</body>
+</html>

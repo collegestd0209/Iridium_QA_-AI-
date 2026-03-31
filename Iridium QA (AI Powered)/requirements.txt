@@ -1,0 +1,27 @@
+# Iridium QA — Python dependencies
+# Install with: pip install -r requirements.txt
+# Then run: playwright install chromium
+
+# ── Core testing ──────────────────────────────────────────────────────────────
+pytest==7.4.3
+pytest-html==4.1.1
+pytest-asyncio==0.23.2
+
+# ── Playwright (browser automation) ──────────────────────────────────────────
+playwright==1.45.0
+pytest-playwright==0.5.0
+
+# ── HTTP client ───────────────────────────────────────────────────────────────
+requests==2.31.0
+urllib3==2.2.1
+
+# ── Config / env ─────────────────────────────────────────────────────────────
+pyyaml==6.0.1
+python-dotenv==1.0.0
+
+# ── AI (Google Gemini) ────────────────────────────────────────────────────────
+google-generativeai==0.8.3
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+colorama==0.4.6
+jsonschema==4.20.0

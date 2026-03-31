@@ -1,0 +1,24 @@
+api_base_url: http://localhost:5000
+base_url: http://localhost:8080
+credentials:
+  password: admin123
+  username: admin@gmail.com
+reporting:
+  report_dir: reports
+  screenshot_dir: screenshots
+  screenshot_on_failure: true
+selectors:
+  dashboard: ''
+  error_message: ''
+  login_button: ''
+  login_email: ''
+  login_password: ''
+  nav_menu: header nav
+  success_indicator: ''
+thresholds:
+  api_response_time: 3.0
+  max_retries: 3
+timeouts:
+  api_response: 10
+  element: 10000
+  page_load: 30000
